@@ -1,0 +1,2 @@
+1 pivot table(s)
+  Summary SalesPivot E1:G8: source Orders!A1:B20: Sum of Amount
