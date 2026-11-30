@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/pivots.svg",
+      "command": ["xlsx-pivots", "examples/pivots.xlsx"],
+      "expect_exit": 0,
+      "cols": 110,
+      "title": "xlsx-pivots examples/pivots.xlsx"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["xlsx-pivots", "examples/clean.xlsx"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "xlsx-pivots examples/clean.xlsx"
+    }
+  ]
+}
